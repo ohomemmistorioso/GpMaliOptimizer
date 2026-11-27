@@ -1,0 +1,1 @@
+# GPMO ProGuard rules
